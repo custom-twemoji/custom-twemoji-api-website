@@ -1,0 +1,4 @@
+{{- $style := .Get 0 -}}
+<div class="center" style='{{- if $style -}}{{ printf " %s" $style | safeCSS }}{{ end }}'>
+  {{- .Inner -}}
+</div>

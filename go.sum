@@ -1,5 +1,7 @@
 github.com/jakejarvis/hugo-mod-twemoji v0.3.0 h1:jfd+zYe2EyQhc40FWNqK1x+/YbCefw6ZuMpUcDlSbcc=
 github.com/jakejarvis/hugo-mod-twemoji v0.3.0/go.mod h1:3A+EjJ50vQEkmnEfhEY3RqPXozuWudsGwHx2UAUn9tA=
-github.com/onweru/compose v0.0.0-20220410084245-65b76042967a h1:bsd3UpOPjyik/cPVvj5t8kVQCpXbDBPF9pkxkJqHINU=
-github.com/onweru/compose v0.0.0-20220410084245-65b76042967a/go.mod h1:tf1kQIBUcwJ/3mRFU5eiMrMvsDScVTK2IEFsZE3hZOc=
+github.com/onweru/compose v0.0.0-20260831163655-ba4a245b7f7c h1:T98e4ef0sJhxpb52CLfjEq3ELh/xijo01kFXPkI5+V0=
+github.com/onweru/compose v0.0.0-20260831163655-ba4a245b7f7c/go.mod h1:2eSBLsKzvKf3r4/vHiKdakIBqDtWACDAqAD7tRdt00o=
 github.com/twitter/twemoji v13.1.0+incompatible/go.mod h1:06L6PdKuWDx/Yh6s4B7yGkAeBmWZzbFZgfNnWlJPPYM=
+github.com/twitter/twemoji v14.0.3+incompatible h1://9ltlTUD/wHnKtuTx+Of//NoFG7nDg6sska/FPXBec=
+github.com/twitter/twemoji v14.0.3+incompatible/go.mod h1:06L6PdKuWDx/Yh6s4B7yGkAeBmWZzbFZgfNnWlJPPYM=
